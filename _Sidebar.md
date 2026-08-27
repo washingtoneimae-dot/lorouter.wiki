@@ -6,3 +6,4 @@
 - [[Getting Started]]
 - [[Roadmap]]
 - [[Related Work]]
+- [[FAQ]]
